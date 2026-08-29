@@ -122,7 +122,7 @@
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center"><a href="https://github.com/luscanascimento/gerenciador">📦 OrderFlow API</a></h3>
+      <h3 align="center"><a href="https://github.com/luscanascimento/orderflow-api">📦 OrderFlow API</a></h3>
       <p align="center">
         <img src="https://img.shields.io/badge/.NET%209-C%23%2013-512BD4" />
         <img src="https://img.shields.io/badge/EF%20Core%209-PostgreSQL-4169E1" />
