@@ -4,7 +4,7 @@
   <p>Building high-performance, security-hardened distributed systems & modern web platforms.</p>
 
   <p>
-    <a href="https://linkedin.com/in/luscanascimento" target="_blank">
+    <a href="https://www.linkedin.com/in/lucas-nascimento-0b773a16a/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:contato.lucasfnascimento@gmail.com">
@@ -135,5 +135,5 @@
 ---
 
 <div align="center">
-  <p>📬 <em>Interested in working together? Feel free to reach out via <a href="https://linkedin.com/in/luscanascimento">LinkedIn</a> or <a href="mailto:contato.lucasfnascimento@gmail.com">Email</a>.</em></p>
+  <p>📬 <em>Interested in working together? Feel free to reach out via <a href="https://www.linkedin.com/in/lucas-nascimento-0b773a16a/">LinkedIn</a> or <a href="mailto:contato.lucasfnascimento@gmail.com">Email</a>.</em></p>
 </div>
