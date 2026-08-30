@@ -20,8 +20,7 @@
 
 - 💻 **Software Engineer** with 5+ years of software engineering and technical support experience developing enterprise web applications, resilient backend architectures, and high-performance microservices/monorepos.
 - 🛡️ **Security & Architecture Enthusiast**: Focused on Clean Architecture, Domain-Driven Design (DDD), cryptography (AES-256-GCM, Argon2id), RFC-compliant auth (TOTP MFA), and concurrency/race-condition mitigation via distributed locks.
-- 🤖 **AI Tooling & MCP**: Experienced in integrating AI agents via the **Model Context Protocol (MCP)** for autonomous workflows and system automation.
-- 🌐 **Available for Full-time Remote Roles** (US, Europe & Global B2B / Contractor).
+- 🤖 **AI Tooling & MCP**: Experienced in integrating AI agents via the **Model Context Protocol (MCP)** for autonomous workflows and system automation
 
 ---
 
