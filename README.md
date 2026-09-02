@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Lucas Nascimento 👋</h1>
-  <p><strong>Software Engineer</strong> | Full Stack & Backend Specialist</p>
+  <p><strong>Software Engineer</strong> | Full Stack</p>
   <p>Building high-performance, security-hardened distributed systems & modern web platforms.</p>
 
   <p>
