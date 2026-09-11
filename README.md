@@ -22,7 +22,6 @@
 - ⚡ **Distributed Systems & Event-Driven Architecture**: Deep experience with Transactional Outbox Pattern (`SELECT ... FOR UPDATE SKIP LOCKED`), multi-tier idempotency, message brokers (RabbitMQ), distributed caching/locks (Redis Lua scripts), and fault tolerance (Polly v8).
 - 🛡️ **Application Security & Hardening**: Focused on Clean Architecture, Domain-Driven Design (DDD), cryptography (AES-256-GCM envelope encryption, Argon2id), constant-time verification, RFC-compliant auth (TOTP MFA), and SSRF protection.
 - 🤖 **AI Orchestration & MCP**: Building and integrating **Model Context Protocol (MCP)** servers to bridge business logic directly with autonomous AI agents.
-- 🌐 **Available for Full-time Remote Roles** (US, Europe & Global B2B / Contractor).
 
 ---
 
